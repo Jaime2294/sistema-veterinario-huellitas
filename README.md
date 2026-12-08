@@ -18,3 +18,5 @@ Aplicación web inicial creada a partir del archivo CONTROL VETERINARIA1(1).xlsx
 
 ## Importante: almacenamiento
 Esta versión guarda los cambios en el almacenamiento local del navegador (localStorage). No sincroniza datos entre computadoras y no incorpora autenticación real. Para uso clínico multiusuario se debe conectar una base de datos en la nube y configurar inicio de sesión y permisos antes de cargar datos reales.
+
+Publicación del Sistema Veterinario Huellitas en GitHub Pages.
